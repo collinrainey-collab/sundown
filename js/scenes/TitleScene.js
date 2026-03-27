@@ -59,10 +59,7 @@ class TitleScene extends Phaser.Scene {
 
     // Keyboard input — Enter to proceed (placeholder for now)
     this.input.keyboard.once('keydown-ENTER', () => {
-      // Future: transition to GameScene or StageSelectScene
-      startPrompt.setText('COMING SOON');
-      startPrompt.setAlpha(1);
-      this.tweens.killTweensOf(startPrompt);
+      this.scene.start('Stage1Scene');
     });
   }
 }

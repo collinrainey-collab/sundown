@@ -5,6 +5,10 @@ const config = {
   parent: 'game-container',
   backgroundColor: '#1A1A2E',
   pixelArt: true,         // nearest-neighbor scaling — keeps pixel art crisp
+  physics: {
+    default: 'arcade',
+    arcade: { gravity: { y: 600 }, debug: false }
+  },
   scale: {
     mode: Phaser.Scale.FIT,
     autoCenter: Phaser.Scale.CENTER_BOTH,
@@ -12,8 +16,8 @@ const config = {
     max: { width: 1536, height: 864 }  // up to 4x native resolution
   },
   scene: [
-    TitleScene
-    // Future scenes added here in order: StageSelectScene, GameScene, etc.
+    TitleScene,
+    Stage1Scene
   ]
 };
 
