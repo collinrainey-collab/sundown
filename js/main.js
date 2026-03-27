@@ -17,7 +17,8 @@ const config = {
   },
   scene: [
     TitleScene,
-    Stage1Scene
+    Stage1Scene,
+    Stage2Scene
   ]
 };
 
